@@ -1,0 +1,46 @@
+name: A technique isn't working
+description: Shield Stun, Stun Slam, Anchor Air Place or Mace D-Tap doesn't land for you.
+labels: ["technique"]
+body:
+  - type: markdown
+    attributes:
+      value: The in-game guide covers the common mistakes for each technique, so check it first.
+  - type: dropdown
+    id: technique
+    attributes:
+      label: Which one?
+      options: ["Shield Stun", "Stun Slam", "Anchor Air Place", "Mace D-Tap", "My own rule"]
+    validations:
+      required: true
+  - type: dropdown
+    id: mc
+    attributes:
+      label: Minecraft version
+      options: ["26.4.1", "26.2"]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Double Click version
+      placeholder: double-click-1.0.0+26.4.1.jar
+    validations:
+      required: true
+  - type: input
+    id: ping
+    attributes:
+      label: Your ping
+      description: Hold Tab in game to see it. This matters most for Anchor Air Place.
+      placeholder: "about 60 ms"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens when you try it?
+      description: For example "the shield breaks but the second hit never lands". Say whether it's a server or singleplayer.
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: A clip
+      description: Optional, but it's the fastest way to see what went wrong.
